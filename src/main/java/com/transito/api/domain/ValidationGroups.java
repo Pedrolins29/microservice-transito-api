@@ -1,4 +1,4 @@
-package com.transito_api.domain;
+package com.transito.api.domain;
 
 public interface ValidationGroups {
 

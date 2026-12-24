@@ -1,4 +1,4 @@
-package com.transito_api.domain.model;
+package com.transito.api.domain.entity;
 
 
 import jakarta.persistence.Entity;

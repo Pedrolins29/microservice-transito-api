@@ -1,4 +1,4 @@
-package com.transito_api.domain.exception;
+package com.transito.api.domain.exception;
 
 public class NegocioException  extends RuntimeException{
 

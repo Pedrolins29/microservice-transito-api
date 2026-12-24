@@ -1,12 +1,12 @@
-package com.transito_api.domain.service;
+package com.transito.api.domain.service;
 
 
-import com.transito_api.domain.exception.NegocioException;
-import com.transito_api.domain.model.Proprietario;
-import com.transito_api.domain.model.StatusVeiculo;
-import com.transito_api.domain.model.Veiculo;
-import com.transito_api.domain.repository.ProprietarioRepository;
-import com.transito_api.domain.repository.VeiculoRepository;
+import com.transito.api.domain.exception.NegocioException;
+import com.transito.api.domain.entity.Proprietario;
+import com.transito.api.domain.entity.StatusVeiculo;
+import com.transito.api.domain.entity.Veiculo;
+import com.transito.api.domain.repository.ProprietarioRepository;
+import com.transito.api.domain.repository.VeiculoRepository;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;

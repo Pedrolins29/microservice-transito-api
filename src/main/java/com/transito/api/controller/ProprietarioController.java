@@ -1,10 +1,8 @@
-package com.transito_api.controller;
+package com.transito.api.controller;
 
-import com.transito_api.domain.exception.NegocioException;
-import com.transito_api.domain.model.Proprietario;
-import com.transito_api.domain.repository.ProprietarioRepository;
-import com.transito_api.domain.service.RegistroProprietarioService;
-import lombok.AllArgsConstructor;
+import com.transito.api.domain.entity.Proprietario;
+import com.transito.api.domain.repository.ProprietarioRepository;
+import com.transito.api.domain.service.RegistroProprietarioService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

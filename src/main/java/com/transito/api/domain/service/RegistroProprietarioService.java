@@ -1,8 +1,8 @@
-package com.transito_api.domain.service;
+package com.transito.api.domain.service;
 
-import com.transito_api.domain.exception.NegocioException;
-import com.transito_api.domain.model.Proprietario;
-import com.transito_api.domain.repository.ProprietarioRepository;
+import com.transito.api.domain.exception.NegocioException;
+import com.transito.api.domain.entity.Proprietario;
+import com.transito.api.domain.repository.ProprietarioRepository;
 import jakarta.transaction.Transactional;
 import lombok.AllArgsConstructor;
 import org.springframework.stereotype.Service;

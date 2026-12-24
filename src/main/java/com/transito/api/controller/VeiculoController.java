@@ -1,9 +1,8 @@
-package com.transito_api.controller;
+package com.transito.api.controller;
 
-import com.transito_api.domain.exception.NegocioException;
-import com.transito_api.domain.model.Veiculo;
-import com.transito_api.domain.repository.VeiculoRepository;
-import com.transito_api.domain.service.RegistroVeiculoService;
+import com.transito.api.domain.entity.Veiculo;
+import com.transito.api.domain.repository.VeiculoRepository;
+import com.transito.api.domain.service.RegistroVeiculoService;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;

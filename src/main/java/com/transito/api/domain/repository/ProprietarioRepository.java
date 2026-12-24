@@ -1,6 +1,6 @@
-package com.transito_api.domain.repository;
+package com.transito.api.domain.repository;
 
-import com.transito_api.domain.model.Proprietario;
+import com.transito.api.domain.entity.Proprietario;
 import org.springframework.data.jpa.repository.JpaRepository;
 import org.springframework.stereotype.Repository;
 

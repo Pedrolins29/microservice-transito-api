@@ -1,4 +1,4 @@
-package com.transito_api;
+package com.transito.api;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
